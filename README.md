@@ -21,9 +21,10 @@ Live link: turn on GitHub Pages (Settings > Pages > main branch) and open the UR
 ## Features
 
 - Pick English, Hindi or Punjabi. All text, voice recognition and spoken replies follow it.
-- Voice or typed entry, understood by a rule-based parser (digits and number words such as paanch sau, dedh sau, dhai sau; Roman, Devanagari and Gurmukhi script).
+- Voice or typed entry, understood by a rule-based parser (digits and number words in Hindi, Punjabi, Hinglish and common English).
+- Speech recognition shows its transcript for review before parsing; edit it or type an entry if needed.
 - Confirmation card before saving, with editable name, amount and type.
-- Passbook per customer, full history, "Today" summary read aloud.
+- Passbook per customer, full history, and a spoken ledger read in the selected English, Hindi, or Punjabi language.
 - WhatsApp confirmation message for the customer.
 - Data stays in the browser (localStorage). No backend, no login.
 
