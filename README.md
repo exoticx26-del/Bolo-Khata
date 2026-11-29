@@ -25,6 +25,7 @@ Live link: turn on GitHub Pages (Settings > Pages > main branch) and open the UR
 - Speech recognition shows its transcript for review before parsing; edit it or type an entry if needed.
 - Confirmation card before saving, with editable name, amount and type.
 - Passbook per customer, full history, and a spoken ledger read in the selected English, Hindi, or Punjabi language.
+- Stop history narration at any time with the playback button.
 - Spoken playback requires a matching speech voice to be installed in the browser or device.
 - WhatsApp confirmation message for the customer.
 - Data stays in the browser (localStorage). No backend, no login.
