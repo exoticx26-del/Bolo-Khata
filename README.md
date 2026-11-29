@@ -2,7 +2,7 @@ Bolo Khata
 
 A voice-first udhaar ledger for small shopkeepers. Say "Ramesh ne paanch sau udhaar liya" in Hindi, Punjabi or Hinglish and the app saves a dated entry with the customer's running balance.
 
-Built by Prabhjot Singh, DAV University (exoticx26@gmail.com) for Scaler x Wispr Flow Build for Bharat.
+Built by Prabhjot Singh (exoticx26@gmail.com) for Scaler x Wispr Flow Build for Bharat.
 
 ## Run it with Docker (one command)
 
